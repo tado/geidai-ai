@@ -14,7 +14,7 @@ categories: ["geidai-ai26"]
 
 ## スライド資料
 
-* [スライド資料 (PDF)]()
+* [スライド資料 (PDF)](https://drive.google.com/file/d/1uD2PbCiBnimskUS9-LpzLx4zkpPVcQIe/view?usp=sharing)
 
 ## GAN の時代の作品
 
