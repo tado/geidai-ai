@@ -14,7 +14,7 @@ categories: ["geidai-ai26"]
 
 ## スライド資料
 
-* [スライド資料 (PDF)](https://drive.google.com/file/d/1uD2PbCiBnimskUS9-LpzLx4zkpPVcQIe/view?usp=sharing)
+* [スライド資料 (PDF)](https://drive.google.com/file/d/1QofjGHVSphUV-gAAbwq3qg2_gee0zWIb/view?usp=sharing)
 
 ## GAN の時代の作品
 
@@ -139,6 +139,21 @@ Oppenheim は、機械学習を使って、この **絶滅したアイリス** �
 
 写真は長く、「そこに実際にあったもの」の記録だと考えられてきました。画像生成AIは、写真のように見えるけれど、何も記録していない画像を作り出します。このような、写真のあとに現れた画像のあり方は、**ポスト・フォトグラフィー** と呼ばれています。ここでは、失われた歴史を再構成したり、存在しない過去を描き出したりする作品を紹介します。
 
+### 参考: AI以前からのポスト・フォトグラフィー
+
+ポスト・フォトグラフィーは、画像生成AIとともに始まったわけではありません。写真がデジタルになり、インターネットで大量に流通するようになったころから、アーティストたちは「撮る」こと以外の方法で写真を扱ってきました。ベルリンのギャラリー AI Edition Berlin の記事「12 Best Contemporary Postphotography Artists」(2026) は、ポスト・フォトグラフィーを「スタイルではなく、状況 (condition)」だと述べ、次のような作家を挙げています。
+
+* **Andreas Müller-Pohle**: 世界最初の写真とされるニエプスの写真をデジタルのデータに変換し、その文字の列を作品にした「Digital Scores」(1995) など、写真を「情報」として扱う
+* **Thomas Ruff**: インターネットから集めた画像を、圧縮によるブロック状の乱れが見えるほど拡大した「jpeg」シリーズ (2004-) など
+* **Penelope Umbrico**: 写真共有サイト Flickr から集めた大量の夕日の写真を並べた「Suns (From Sunsets) from Flickr」(2006-)
+* **Mishka Henner**: Google ストリートビューの画像から、道ばたに立つ女性たちの姿を抜き出した「No Man's Land」(2011-) など、撮影せずに、既存の画像のシステムから写真を「選ぶ」
+* **Hito Steyerl**: ネットを流通する低解像度の画像を論じたエッセイ「In Defense of the Poor Image (貧しい画像を擁護して)」(2009)
+* **Harun Farocki**: 機械が機械のために作る「オペレーショナル・イメージ」を扱った映像作品「Eye/Machine」(2001-2003)
+
+この記事では、ほかに、この資料で紹介している Joan Fontcuberta、Trevor Paglen、Boris Eldagsen、Filippo Venturi、草野絵美と、ドキュメンタリーの手法で写真の証言の限界を問う Laia Abril も挙げられています。
+
+* [AI Edition Berlin「12 Best Contemporary Postphotography Artists」](https://ai-edition-berlin.myshopify.com/blogs/news/best-contemporary-postphotography-artists)
+
 ### Egor Kraft「Content Aware Studies」(2017-)
 
 ![](https://kraft.studio/wp-content/uploads/2023/04/CAS_alexanderlevy_2019_TGood_B007.webp)
@@ -148,6 +163,20 @@ Oppenheim は、機械学習を使って、この **絶滅したアイリス** �
 Egor Kraft の「Content Aware Studies」は、失われた歴史の断片を、機械学習と生成AIで再構築する「準考古学的な探査」です。古代ギリシャやローマの彫像やフリーズ (建物の帯状の浮き彫り) を3Dスキャンした数千点のデータを使って、GAN などのモデルに欠けた部分を生成させ、その結果を3Dプリントや機械による彫刻で実物にしています。大理石やポリアミドの彫刻、機械学習のアルゴリズム、独自のソフトウェアとデータセットを組み合わせた、複数の画面を使った映像インスタレーションとして展示されています。
 
 * [Egor Kraft「Content Aware Studies」](https://kraft.studio/cas/)
+
+### Trevor Paglen「Adversarially Evolved Hallucinations」(2017-)
+
+![](https://paglen.studio/wp-content/uploads/2020/06/Paglen-Highway_of_Death-Corpus-2017-1024x820.jpg)
+
+<small>画像出典: Trevor Paglen「Highway of Death (Corpus: The Aftermath of the First Smart War)」(2017), [paglen.studio](https://paglen.studio/2020/04/09/hallucinations/)</small>
+
+アメリカのアーティスト Trevor Paglen は、監視技術や、AIの学習データを問う作品で知られています。第5回の映像「HOW TO SEE LIKE A MACHINE」にも登場しました。
+
+画像認識のAIは、「フォーク」「スプーン」のように分類された大量の画像 (学習データ) を使って、物を見分けることを学びます。Paglen は、文学、哲学、民間の言い伝え、歴史といった「非合理的な」ものをもとに、自分で学習データを作りました。フロイトの精神分析の象徴だけを見るAI「Interpretations of Dreams (夢判断)」や、彗星や日食のような不吉な前兆だけを見るAI「Omens and Portents (凶兆)」などです。そして、GAN を使って、AIがそれらを「見た」と判断する画像を生成させ、**「幻覚 (Hallucination)」** と名づけました。
+
+2017年にニューヨークのギャラリー Metro Pictures で開いた個展「A Study of Invisible Images」で発表された作品です。写真のように見えるこれらの画像は、カメラが写したものではなく、機械が世界をどのように分類して見ているのかを映し出しています。Paglen は、2026年の展覧会「Imaging After Photography」(後述) にも出展しました。
+
+* [Trevor Paglen「Hallucinations」](https://paglen.studio/2020/04/09/hallucinations/)
 
 ### Grégory Chatonsky「The Dream of Stones」(2024)
 
@@ -170,6 +199,18 @@ Egor Kraft の「Content Aware Studies」は、失われた歴史の断片を、
 画像は1960年代のコダクロームのスライドのように見えます。人々の顔はわずかにゆがみ、看板の文字は読めませんが、その場の「雰囲気」は見事に再現されています。描かれているのは、現実の記録ではなく、私たちの集合的な記憶のなかにある「アメリカ西部」のイメージです。第2回で見た「平均への引力」を、あえて作品の主題にしているともいえます。
 
 * [Roope Rainisto「Life in West America」](https://lifeinwestamerica.com/)
+
+### Boris Eldagsen「PSEUDOMNESIA」(2022-)
+
+![](https://www.eldagsen.com/wp-content/uploads/2022/12/eldagsen_THEELECTRICIAN-703x700.jpg)
+
+<small>画像出典: Boris Eldagsen「PSEUDOMNESIA: The Electrician」, [eldagsen.com](https://www.eldagsen.com/sony-world-photography-awards-2023/)</small>
+
+第2回で紹介したドイツのアーティスト Boris Eldagsen は、2023年にソニー・ワールド・フォトグラフィー・アワードの受賞を辞退した「The Electrician」を含むシリーズ「PSEUDOMNESIA」で知られています。タイトルは「偽りの記憶」を意味する言葉です。作品は、昔の家族写真のような、古いモノクロ写真の見た目をしています。
+
+Eldagsen の作品は、AIで作ったことの驚きに頼るのではなく、写真の視覚的な約束事を見事にまねることで、作者は誰か、何を証言しているのか、誰の記憶なのかという境目をあいまいにしていきます。Eldagsen 自身は、AIで生成した画像を写真とは区別して、**「プロンプトグラフィー」** と呼ぶことを提案しています。
+
+* [Boris Eldagsen「Sony World Photography Awards 2023」](https://www.eldagsen.com/sony-world-photography-awards-2023/)
 
 ### Niceaunties「The Auntieverse」(2023-2024)
 
@@ -198,6 +239,20 @@ Egor Kraft の「Content Aware Studies」は、失われた歴史の断片を、
 * [Michael Christopher Brown「90 Miles」](https://www.michaelchristopherbrown.com/artificial-intelligence/90-miles)
 * [Digital Camera World「Photojournalist uses Midjourney to create intense new photo series - is it cheating?」](https://www.digitalcameraworld.com/news/photojournalist-uses-midjourney-to-create-intense-new-photo-series-is-it-cheating)
 * [PetaPixel「Photojournalist Controversially Turns to AI to Illustrate 'Inaccessible' Stories」](https://petapixel.com/2023/05/15/photojournalist-controversially-turns-to-ai-to-illustrate-inaccessible-stories)
+
+### Filippo Venturi「Broken Mirror」(2023)
+
+![](http://static1.squarespace.com/static/5874942e5016e1722bc622f3/t/63ee0e944e58f34cd5373886/1676545684279/broken-mirror-korea-19.png?format=1500w)
+
+<small>画像出典: [Filippo Venturi「Broken Mirror」](https://filippo-venturi.squarespace.com/blog/broken-mirror-korea)</small>
+
+イタリアのドキュメンタリー写真家 Filippo Venturi は、2015年から朝鮮半島を撮影し、韓国の経済成長や、北朝鮮の全体主義体制と、それが人々にもたらしたものを記録してきました。
+
+「Broken Mirror」(2023) は、ドキュメンタリーの表現を使いながら、自分の北朝鮮の見方と、AIの見方を混ぜ合わせた作品です。Venturi は、Midjourney に作りたい画像を詳しく説明し、1枚ごとに数百回の生成をくりかえしました。北朝鮮の人々の日常の場面に、虫という異物が入り込み、だんだん大きくなって人々を支配しているかのように見えてきます。そして最後には、人々自身が虫に変わっていきます。
+
+カフカの『変身』を思わせるこの異物は、社会に入り込んで人々を管理するテクノロジーやAIの隠喩でもあります。Venturi は、この作品を「自分とAIとの妥協の結果」だと述べています。報道写真家が、取材の経験とAIを組み合わせた作品として、Michael Christopher Brown の「90 Miles」と比べてみると、AIとの距離の取り方の違いが見えてきます。
+
+* [Filippo Venturi「Broken Mirror」](https://filippo-venturi.squarespace.com/blog/broken-mirror-korea)
 
 ### Phillip Toledano「Another America」、「We Are At War」(2024)
 
@@ -244,7 +299,7 @@ Egor Kraft の「Content Aware Studies」は、失われた歴史の断片を、
 
 2026年1月23日から5月9日まで、アメリカ・ヒューストンのライス大学ムーディ芸術センターで、展覧会「Imaging After Photography (写真のあとのイメージ)」が開かれました。AIによって、写真、そして私たちの経験がどう形づくられているのかを探る展覧会です。
 
-出展作家は、この資料でも紹介した Nouf Aljowaysir、Refik Anadol、Grégory Chatonsky、Sofia Crespo、Joan Fontcuberta、Lisa Oppenheim と、AIの学習データや顔認識を問い続けてきた Trevor Paglen の7人です。2016年から現在までの作品が並び、Crespo は19世紀のサイアノタイプ (青写真) をもとに、ニューラルネットワークが生物の形をどう解釈し直すかを探る作品を出展しました。合成的分類学とポスト・フォトグラフィーの作品が、一つの展覧会のなかで「写真のあと」という問いとして並べられたことになります。
+出展作家は、この資料でも紹介した Nouf Aljowaysir、Refik Anadol、Grégory Chatonsky、Sofia Crespo、Joan Fontcuberta、Lisa Oppenheim、Trevor Paglen の7人です。2016年から現在までの作品が並び、Crespo は19世紀のサイアノタイプ (青写真) をもとに、ニューラルネットワークが生物の形をどう解釈し直すかを探る作品を出展しました。合成的分類学とポスト・フォトグラフィーの作品が、一つの展覧会のなかで「写真のあと」という問いとして並べられたことになります。
 
 * [e-flux「Imaging After Photography」](https://www.e-flux.com/announcements/6784287/imaging-after-photography)
 * [Rice University「Beyond the lens: Moody Center for the Arts exhibition explores intersection of photography and AI」](https://news.rice.edu/news/2026/beyond-lens-moody-center-arts-exhibition-explores-intersection-photography-and-ai)
@@ -262,11 +317,15 @@ Egor Kraft の「Content Aware Studies」は、失われた歴史の断片を、
 * [Roope Rainisto「Life in West America」](https://lifeinwestamerica.com/)
 * [Niceaunties](https://www.niceaunties.com/)
 * [Michael Christopher Brown「90 Miles」](https://www.michaelchristopherbrown.com/artificial-intelligence/90-miles)
+* [Trevor Paglen「Hallucinations」](https://paglen.studio/2020/04/09/hallucinations/)
+* [Boris Eldagsen](https://www.eldagsen.com/)
+* [Filippo Venturi「Broken Mirror」](https://filippo-venturi.squarespace.com/blog/broken-mirror-korea)
 * [Gazelli Art House「Nouf Aljowaysir」](https://gazelliarthouse.com/artworks/19858-nouf-aljowaysir-salaf-ancestors-series-2021/)
 * [人工知能と創作 2025「最終課題制作のヒント1 - 画像生成: 生成コレクション / 合成的分類学 / ポスト・フォトグラフィー」](https://yoppa.org/geidai-ai25/18716.html)
 
 ## 参考文献
 
+* [AI Edition Berlin. "12 Best Contemporary Postphotography Artists."](https://ai-edition-berlin.myshopify.com/blogs/news/best-contemporary-postphotography-artists) 2026.
 * [Tokyo Art Beat「Synthetic Natures もつれあう世界: AIと生命の現在地」展レポート](https://www.tokyoartbeat.com/articles/-/synthetic-natures-chanel-nexus-hall-report-202510), 2025.
 * [e-flux. "Imaging After Photography."](https://www.e-flux.com/announcements/6784287/imaging-after-photography) 2026.
 * [Rice University. "Beyond the lens: Moody Center for the Arts exhibition explores intersection of photography and AI."](https://news.rice.edu/news/2026/beyond-lens-moody-center-arts-exhibition-explores-intersection-photography-and-ai) 2026.

@@ -274,6 +274,21 @@ paginate: true
 - 写真のあとに現れた、こうした画像のあり方 = **ポスト・フォトグラフィー**
 - 失われた歴史を再構成したり、存在しない過去を描き出したりする作品
 
+
+---
+
+## 参考: AI以前からのポスト・フォトグラフィー
+
+- AI Edition Berlin の記事 (2026): ポスト・フォトグラフィーは「スタイルではなく、状況 (condition)」
+- **Andreas Müller-Pohle**「Digital Scores」(1995): 世界最初の写真 (ニエプス) をデジタルのデータに変換
+- **Thomas Ruff**「jpeg」(2004-): ネットの画像を、圧縮の乱れが見えるほど拡大
+- **Penelope Umbrico**「Suns (From Sunsets) from Flickr」(2006-): Flickr の大量の夕日の写真を並べる
+- **Mishka Henner**「No Man's Land」(2011-): Google ストリートビューから写真を「選ぶ」
+- **Hito Steyerl**「In Defense of the Poor Image」(2009): ネットを流通する低解像度の画像を論じる
+- **Harun Farocki**「Eye/Machine」(2001-2003): 機械が機械のために作る「オペレーショナル・イメージ」
+
+<!-- _footer: '[AI Edition Berlin「12 Best Contemporary Postphotography Artists」](https://ai-edition-berlin.myshopify.com/blogs/news/best-contemporary-postphotography-artists)' -->
+
 ---
 
 ## Egor Kraft「Content Aware Studies」(2017-)
@@ -294,6 +309,32 @@ paginate: true
 - 大理石やポリアミドの彫刻、機械学習のアルゴリズム、独自のソフトウェアとデータセットを組み合わせた、複数の画面の映像インスタレーション
 
 <!-- _footer: '[Egor Kraft「Content Aware Studies」](https://kraft.studio/cas/)' -->
+
+
+---
+
+## Trevor Paglen「Adversarially Evolved Hallucinations」(2017-)
+
+- 監視技術や、AIの学習データを問うアーティスト (第5回「HOW TO SEE LIKE A MACHINE」)
+- 「非合理的な」ものから自分で学習データを作り、AIが「見た」画像を GAN で生成
+
+![height:250](https://paglen.studio/wp-content/uploads/2020/06/Paglen-Highway_of_Death-Corpus-2017-1024x820.jpg)
+
+<!-- _footer: '画像出典: Trevor Paglen「Highway of Death (Corpus: The Aftermath of the First Smart War)」(2017), [paglen.studio](https://paglen.studio/2020/04/09/hallucinations/)' -->
+
+---
+
+## 機械が見る「幻覚」
+
+- 画像認識のAIは、「フォーク」「スプーン」のように分類された大量の画像で、物を見分けることを学ぶ
+- Paglen は、文学、哲学、民間の言い伝え、歴史などから、自分で学習データを作った
+  - 「Interpretations of Dreams (夢判断)」: フロイトの精神分析の象徴だけを見るAI
+  - 「Omens and Portents (凶兆)」: 彗星や日食のような不吉な前兆だけを見るAI
+- AIがそれらを「見た」と判断する画像を GAN で生成し、**「幻覚 (Hallucination)」** と名づけた
+- 2017年、ニューヨークの Metro Pictures の個展「A Study of Invisible Images」で発表
+- 写真のように見えるが、機械が世界をどう分類して見ているのかを映し出す
+
+<!-- _footer: '[Trevor Paglen「Hallucinations」](https://paglen.studio/2020/04/09/hallucinations/)' -->
 
 ---
 
@@ -328,6 +369,31 @@ paginate: true
 - 第2回の「平均への引力」を、あえて作品の主題にしている
 
 <!-- _footer: '[Roope Rainisto「Life in West America」](https://lifeinwestamerica.com/)' -->
+
+
+---
+
+## Boris Eldagsen「PSEUDOMNESIA」(2022-)
+
+- 第2回で紹介した、ソニー・ワールド・フォトグラフィー・アワードの受賞を辞退した「The Electrician」を含むシリーズ
+- タイトルは「偽りの記憶」を意味する言葉。昔の家族写真のような、古いモノクロ写真の見た目
+
+![height:250](https://www.eldagsen.com/wp-content/uploads/2022/12/eldagsen_THEELECTRICIAN-703x700.jpg)
+
+<!-- _footer: '画像出典: Boris Eldagsen「PSEUDOMNESIA: The Electrician」, [eldagsen.com](https://www.eldagsen.com/sony-world-photography-awards-2023/)' -->
+
+---
+
+## 写真の約束事をまねる
+
+- AIで作ったことの驚きに頼らない
+- 写真の視覚的な約束事を見事にまねることで、境目をあいまいにする
+  - 作者は誰か
+  - 何を証言しているのか
+  - 誰の記憶なのか
+- Eldagsen は、AIで生成した画像を写真とは区別して **「プロンプトグラフィー」** と呼ぶことを提案
+
+<!-- _footer: '[Boris Eldagsen「Sony World Photography Awards 2023」](https://www.eldagsen.com/sony-world-photography-awards-2023/) / [AI Edition Berlin](https://ai-edition-berlin.myshopify.com/blogs/news/best-contemporary-postphotography-artists)' -->
 
 ---
 
@@ -375,6 +441,32 @@ paginate: true
   - 事実を記録してきた報道写真と、AIの画像の境界を問う
 
 <!-- _footer: '[Digital Camera World](https://www.digitalcameraworld.com/news/photojournalist-uses-midjourney-to-create-intense-new-photo-series-is-it-cheating) / [PetaPixel](https://petapixel.com/2023/05/15/photojournalist-controversially-turns-to-ai-to-illustrate-inaccessible-stories)' -->
+
+
+---
+
+## Filippo Venturi「Broken Mirror」(2023)
+
+- イタリアのドキュメンタリー写真家。2015年から朝鮮半島を撮影してきた
+- 自分の北朝鮮の見方と、AIの見方を混ぜ合わせた作品
+
+![height:250](http://static1.squarespace.com/static/5874942e5016e1722bc622f3/t/63ee0e944e58f34cd5373886/1676545684279/broken-mirror-korea-19.png?format=1500w)
+
+<!-- _footer: '画像出典: [Filippo Venturi「Broken Mirror」](https://filippo-venturi.squarespace.com/blog/broken-mirror-korea)' -->
+
+---
+
+## 自分とAIとの妥協
+
+- Midjourney に作りたい画像を詳しく説明し、1枚ごとに数百回の生成をくりかえした
+- 北朝鮮の人々の日常の場面に、虫という異物が入り込む
+  - だんだん大きくなり、人々を支配しているかのように見えてくる
+  - 最後には、人々自身が虫に変わる
+- カフカの『変身』を思わせる異物は、人々を管理するテクノロジーやAIの隠喩でもある
+- Venturi は「自分とAIとの妥協の結果」だと述べる
+- 「90 Miles」と比べると、報道写真家とAIの距離の取り方の違いが見えてくる
+
+<!-- _footer: '[Filippo Venturi「Broken Mirror」](https://filippo-venturi.squarespace.com/blog/broken-mirror-korea)' -->
 
 ---
 
@@ -456,8 +548,7 @@ paginate: true
 - 2026年1月23日〜5月9日、アメリカ・ヒューストンのライス大学ムーディ芸術センター
 - AIによって、写真、そして私たちの経験がどう形づくられているのかを探る
 - 出展作家 (7人)
-  - 今日紹介した Aljowaysir、Anadol、Chatonsky、Crespo、Fontcuberta、Oppenheim
-  - AIの学習データや顔認識を問い続けてきた Trevor Paglen
+  - 今日紹介した Aljowaysir、Anadol、Chatonsky、Crespo、Fontcuberta、Oppenheim、Paglen
 - Crespo は19世紀のサイアノタイプ (青写真) をもとに、ニューラルネットワークが生物の形をどう解釈し直すかを探る作品を出展
 - 合成的分類学とポスト・フォトグラフィーが「写真のあと」という問いとして並べられた
 
@@ -469,6 +560,7 @@ paginate: true
 
 <style scoped>ul { font-size: 0.8em; }</style>
 
+- [AI Edition Berlin. "12 Best Contemporary Postphotography Artists."](https://ai-edition-berlin.myshopify.com/blogs/news/best-contemporary-postphotography-artists) 2026.
 - [Tokyo Art Beat「Synthetic Natures もつれあう世界: AIと生命の現在地」展レポート](https://www.tokyoartbeat.com/articles/-/synthetic-natures-chanel-nexus-hall-report-202510), 2025.
 - [e-flux. "Imaging After Photography."](https://www.e-flux.com/announcements/6784287/imaging-after-photography) 2026.
 - [Rice University. "Beyond the lens: Moody Center for the Arts exhibition explores intersection of photography and AI."](https://news.rice.edu/news/2026/beyond-lens-moody-center-arts-exhibition-explores-intersection-photography-and-ai) 2026.
