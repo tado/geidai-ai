@@ -65,9 +65,11 @@ paginate: true
   - 作家が自分で集めた一つの種類の画像を学習させる
   - その種類の画像を、無限に生み出す
 - 拡散モデルの時代の作品
-  - 言葉で指示しながら生成する
-  - 存在しない生き物の体系や、存在しない過去の写真まで、首尾一貫した世界を描き出す
-- この違いを意識しながら、作品を見ていく
+  - 言葉で指示しながら、あらゆる種類の画像を生成する
+  - 存在しない過去の写真や歴史の場面まで、本物の写真と見分けのつかない画像を描き出す
+- ただし、しくみと作品のテーマは一対一ではない
+  - 存在しない生き物を分類する「合成的分類学」は、GAN の時代に始まり、拡散モデルの時代にも続く
+- どのしくみを使っているかにも注意しながら、作品を見ていく
 
 ---
 
@@ -163,15 +165,18 @@ paginate: true
 
 <!-- _class: bigtxt -->
 
-# 合成的分類学<br>拡散モデルの時代の世界構築
+# 合成的分類学<br>AIによる世界構築
 
 ---
 
 ## 「サーフィン」から「世界構築」へ
 
 - GAN の時代: 潜在空間 (学習した画像の特徴を表す数値の空間) をあてもなく漂う「サーフィン」
-- 拡散モデルの時代: 首尾一貫した **世界を構築する** 方向へ
+- 首尾一貫した **世界を構築する** 方向へ
   - 一枚の画像ではなく、存在しない生き物の分類体系や、存在しない自然の記録を作り上げる
+- この流れは、拡散モデルが広まる前の GAN の時代に始まった
+  - Sofia Crespo: 2018年ごろから、GAN や CNN で存在しない生き物を生み出す
+  - 拡散モデルの時代: Refik Anadol「Large Nature Model」など、自然の画像で調整した大規模なモデル
 - アーティストは、AIを使う「デジタル博物学者」
   - モデルの潜在空間にだけ生息する新種を発見し、分類する
 
@@ -188,12 +193,15 @@ paginate: true
 
 ---
 
-## 平面から生態系へ
+## 拡散モデル以前の「新種」から、生態系へ
 
-- GAN から拡散モデルへの移行で、生き物の体のつくりの複雑さや、質感のリアルさが大きく向上
-- 海洋のデータを使った3次元のシミュレーションなど、平面の画像をこえて、生態系そのものを構築する方向へ
+- 「Artificial Natural History」は、拡散モデルが広まる前の2020年に始まった作品
+  - 作家のサイトでは、技法として CNN (畳み込みニューラルネットワーク) を挙げている
+- 「Neural Zoo」(2018-) 以来、自然の画像で学習させたニューラルネットワークで、存在しない生き物を生み出してきた
+  - 「Critically Extant」(2021-2022): 約300万枚の自然の画像と約1万種の説明で学習させた GAN で、絶滅危惧種の姿を生成
+- その後は、海洋のデータを使った3次元のモデルや、人工生命のシミュレーションなど、平面の画像をこえて、生態系そのものを構築する方向へ
 
-<!-- _footer: '[Sofia Crespo「Artificial Natural History」](https://sofiacrespo.com/artificial-natural-history/)' -->
+<!-- _footer: '[Sofia Crespo「Artificial Natural History」](https://sofiacrespo.com/artificial-natural-history/) / [NVIDIA Blog (Critically Extant)](https://blogs.nvidia.com/blog/2022/05/12/ai-art-times-square-endangered-species/)' -->
 
 ---
 
@@ -211,17 +219,17 @@ paginate: true
 
 ## Entangled Others の主な作品
 
-- 「Beneath the Neural Waves」
-  - サンゴ礁のデータセットから3次元のモデルを生成し、デジタルの生態系を作る
+- 「Beneath the Neural Waves」(2020-2022)
+  - サンゴ礁のデータセットで学習させた 3D GAN や CNN で3次元のモデルを生成し、デジタルの生態系を作る
 - 「Sediment Nodes」(2022-2023)
   - 生態系の要素のつながりを、堆積物の層のように描き出す
 - 「Self-Contained」(2023-2024)
   - 画像をAIが扱える形に変換する過程を DNA の突然変異になぞらえる
-  - 画像どうしを「交配」させたり「接ぎ木」したりして、視覚情報の進化をたどる
+  - ニューラルネットワークと人工生命 (a-life) のシミュレーションで、画像どうしを「交配」させたり「接ぎ木」したりして、視覚情報の進化をたどる
 - 「Liquid Strata」(2024)
-  - 深海に降り積もる有機物の粒「マリンスノー」の現象を可視化する
+  - 人工生命 (a-life) のシミュレーションで、深海に降り積もる有機物の粒「マリンスノー」の現象を可視化する
 
-<!-- _footer: '[Sediment Nodes](https://entangledothers.studio/sediment-nodes/) / [Self-Contained](https://entangledothers.studio/self-contained/) / [Liquid Strata](https://entangledothers.studio/liquid-strata/)' -->
+<!-- _footer: '[Beneath the Neural Waves](https://entangledothers.studio/beneath-the-neural-waves/) / [Sediment Nodes](https://entangledothers.studio/sediment-nodes/) / [Self-Contained](https://entangledothers.studio/self-contained/) / [Liquid Strata](https://entangledothers.studio/liquid-strata/)' -->
 
 ---
 
@@ -263,6 +271,7 @@ paginate: true
 - ナショナル ジオグラフィックやスミソニアン博物館などから提供された、1億枚以上の自然の画像で学習
   - サンゴ礁、熱帯雨林、氷河など
   - Anadol は、これらの画像を「倫理的に調達した」と説明
+  - Getty Images が NVIDIA の Edify で作った画像生成の基盤モデルを、自然の画像で調整 (NVIDIA による)
 - 気候変動によって、こうした生態系は失われつつある
   - モデルを、失われていく自然を記録する **「生きたアーカイブ (Living Archive)」** として位置づける
 - 2026年6月開館の DATALAND (第4回) の最初の展覧会「Machine Dreams: Rainforest」も、熱帯雨林がテーマ
