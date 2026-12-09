@@ -14,7 +14,7 @@ categories: ["geidai-ai26"]
 
 ## スライド資料
 
-* [スライド資料 (PDF)]()
+* [スライド資料 (PDF)](https://drive.google.com/file/d/1S8gEUxq2basED4P0M6ES9Eh4EacHX12I/view?usp=sharing)
 
 ## スペキュラティブ・デザインとは
 
