@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" width="800" height="470" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2F5D8A"/>
+    </marker>
+  </defs>
+
+  <rect width="800" height="470" fill="#FFFFFF"/>
+
+  <!-- 人間 -->
+  <text x="40" y="44" font-size="15" font-weight="bold" fill="#222">人間</text>
+  <rect x="30" y="60" width="150" height="70" rx="8" fill="#FFFFFF" stroke="#555" stroke-width="1.5"/>
+  <text x="105" y="91" font-size="14" fill="#222" text-anchor="middle">言葉で依頼する</text>
+  <text x="105" y="112" font-size="12" fill="#666" text-anchor="middle">「サイトマップを作って」</text>
+  <line x1="180" y1="95" x2="236" y2="95" stroke="#2F5D8A" stroke-width="2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+
+  <!-- ホスト -->
+  <rect x="240" y="30" width="250" height="400" rx="10" fill="#F4F4F4" stroke="#555" stroke-width="1.5"/>
+  <text x="365" y="58" font-size="16" font-weight="bold" fill="#222" text-anchor="middle">MCPホスト</text>
+  <text x="365" y="78" font-size="12.5" fill="#666" text-anchor="middle">Claude Code (デスクトップアプリ)</text>
+
+  <rect x="265" y="95" width="200" height="66" rx="8" fill="#FFFFFF" stroke="#555" stroke-width="1.2"/>
+  <text x="365" y="123" font-size="14" font-weight="bold" fill="#2F5D8A" text-anchor="middle">AIモデル (LLM)</text>
+  <text x="365" y="143" font-size="12" fill="#555" text-anchor="middle">どのツールを使うか考える</text>
+
+  <rect x="265" y="200" width="200" height="60" rx="8" fill="#FFFFFF" stroke="#555" stroke-width="1.2"/>
+  <text x="365" y="226" font-size="14" font-weight="bold" fill="#222" text-anchor="middle">MCPクライアント 1</text>
+  <text x="365" y="245" font-size="12" fill="#555" text-anchor="middle">Figma 用</text>
+
+  <rect x="265" y="330" width="200" height="60" rx="8" fill="#FFFFFF" stroke="#555" stroke-width="1.2"/>
+  <text x="365" y="356" font-size="14" font-weight="bold" fill="#222" text-anchor="middle">MCPクライアント 2</text>
+  <text x="365" y="375" font-size="12" fill="#555" text-anchor="middle">ほかのサーバー用</text>
+
+  <line x1="365" y1="161" x2="365" y2="196" stroke="#2F5D8A" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="300" y1="161" x2="300" y2="326" stroke="#2F5D8A" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arr)"/>
+
+  <!-- サーバー: Figma (リモート) -->
+  <rect x="590" y="185" width="180" height="90" rx="8" fill="#FFFFFF" stroke="#2F5D8A" stroke-width="2"/>
+  <text x="680" y="212" font-size="14" font-weight="bold" fill="#2F5D8A" text-anchor="middle">MCPサーバー</text>
+  <text x="680" y="232" font-size="13" fill="#222" text-anchor="middle">Figma (リモート)</text>
+  <text x="680" y="252" font-size="11" fill="#666" text-anchor="middle">mcp.figma.com/mcp</text>
+  <line x1="465" y1="230" x2="586" y2="230" stroke="#2F5D8A" stroke-width="2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text x="525" y="218" font-size="11.5" fill="#555" text-anchor="middle">HTTP</text>
+  <text x="527" y="252" font-size="11" fill="#555" text-anchor="middle">OAuthで認証</text>
+
+  <!-- Figmaのファイル -->
+  <rect x="610" y="60" width="140" height="70" rx="8" fill="#F4F4F4" stroke="#555" stroke-width="1.2"/>
+  <text x="680" y="90" font-size="13.5" fill="#222" text-anchor="middle">Figmaのファイル</text>
+  <text x="680" y="110" font-size="11.5" fill="#666" text-anchor="middle">デザイン / FigJam</text>
+  <line x1="680" y1="181" x2="680" y2="134" stroke="#2F5D8A" stroke-width="2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text x="690" y="162" font-size="11.5" fill="#555">読む・書く</text>
+
+  <!-- サーバー: ローカル -->
+  <rect x="590" y="315" width="180" height="90" rx="8" fill="#FFFFFF" stroke="#555" stroke-width="1.5"/>
+  <text x="680" y="342" font-size="14" font-weight="bold" fill="#222" text-anchor="middle">MCPサーバー</text>
+  <text x="680" y="362" font-size="13" fill="#222" text-anchor="middle">(ローカル)</text>
+  <text x="680" y="382" font-size="11" fill="#666" text-anchor="middle">同じパソコンの上で動く</text>
+  <line x1="465" y1="360" x2="586" y2="360" stroke="#555" stroke-width="1.5" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text x="525" y="348" font-size="11.5" fill="#555" text-anchor="middle">標準入出力</text>
+  <text x="525" y="380" font-size="11.5" fill="#555" text-anchor="middle">(stdio)</text>
+
+  <text x="400" y="456" font-size="12" fill="#666" text-anchor="middle">ホストは、つなぐサーバーごとにクライアントを1つ作る</text>
+</svg>
