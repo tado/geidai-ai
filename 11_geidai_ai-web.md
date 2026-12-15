@@ -20,7 +20,7 @@ categories: ["geidai-ai26"]
 
 ## スライド資料
 
-* [スライド資料 (PDF)]()
+* [スライド資料 (PDF)](https://drive.google.com/file/d/17roUnIKNe3AYa0Cxp_i036oRi-h8Krg-/view?usp=sharing)
 
 ## MCP とは何か
 
