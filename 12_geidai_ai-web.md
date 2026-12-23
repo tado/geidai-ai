@@ -18,6 +18,10 @@ categories: ["geidai-ai26"]
 
 使われているAIについては、AICAのサイトに加えて、作者のサイト、論文、インタビュー記事などで確認できたものを書いています。確認できなかった場合は「非公表」などと記しました。
 
+## スライド資料
+
+* [スライド資料 (PDF)](https://drive.google.com/file/d/15i2JoU268Di8pYmr4HtsgTGqTyfEYC3I/view?usp=sharing)
+
 ## AI Creative Future Awards とは
 
 ![](https://aica-awards.com/images/ogp.png)
